@@ -5,7 +5,7 @@ Interactive restaurant sales &amp; tipping dashboard built with Python, Pandas, 
 An interactive data analytics web app built with **Python, Pandas, Seaborn, Matplotlib, and Streamlit** to analyze restaurant sales, peak revenue days, and tipping behavior.
 
 ## 🔗 Live Demo
-👉 [Open Live Dashboard](https://your-app-link-here.streamlit.app)
+👉 [Open Live Dashboard](https://restaurant-sales-dashboard1.streamlit.app/)
 
 ## 📊 Features
 - **Interactive Filters:** Filter data by meal time (**Lunch / Dinner**) and **Day of the week** from the sidebar.
