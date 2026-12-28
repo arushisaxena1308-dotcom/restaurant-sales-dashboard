@@ -17,7 +17,7 @@ An interactive data analytics web app built with **Python, Pandas, Seaborn, Matp
 1. **Weekend Revenue Peak:** Saturday and Sunday generate the highest total sales, while Friday is the slowest day.
 2. **Higher Dinner Tips:** Customers tip higher on average during **Dinner** compared to **Lunch**.
 
-## 📁 Sample Data
+## 📁 Sample Data File
 A 7-day test dataset (`test_7days.csv`) covering Monday through Sunday is included in this repository so you can easily download and test the custom CSV upload feature.
 
 ## 🛠️ Tech Stack
