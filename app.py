@@ -9,8 +9,8 @@ st.set_page_config(
 
 st.title("🍽️ Restaurant Sales & Tipping Dashboard")
 st.write(
-    "Apna **CSV file upload karo** (ya default sample data explore karo) aur"
-    " turant charts & summary dekho."
+    "Upload your **CSV file** from the sidebar (or explore the default sample"
+    " dataset) to instantly view charts and summary metrics."
 )
 
 # --- FILE UPLOAD OPTION ---
@@ -100,7 +100,9 @@ else:
     with c2:
       value_col = st.selectbox("Calculate (Number):", num_cols)
 
-    agg_type = st.radio("Metric:", ["Total (Sum)", "Average (Mean)"], horizontal=True)
+    agg_type = st.radio(
+        "Metric:", ["Total (Sum)", "Average (Mean)"], horizontal=True
+    )
     if agg_type == "Total (Sum)":
       grouped = df.groupby(group_col)[value_col].sum()
     else:
@@ -113,7 +115,10 @@ else:
     ax.tick_params(axis="x", rotation=45)
     st.pyplot(fig)
   else:
-    st.warning("Need at least one text/category column and one number column to draw a bar chart.")
+    st.warning(
+        "Need at least one text/category column and one number column to draw a"
+        " bar chart."
+    )
 
 with st.expander("View Raw Data Table"):
   st.dataframe(df if not required_cols.issubset(df.columns) else filtered_df)
